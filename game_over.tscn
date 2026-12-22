@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://b6dmgvq4meax5"]
+
+[ext_resource type="Script" uid="uid://bmvqmislhnid8" path="res://game_over.gd" id="1_y26ei"]
+
+[node name="GameOver" type="Control" unique_id=184497532]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -319.0
+offset_right = -536.0
+offset_bottom = -284.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y26ei")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=583614157]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -5.0
+offset_right = 1113.0
+offset_bottom = 608.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.06666667, 0.06666667, 0.06666667, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=801843383]
+layout_mode = 0
+offset_top = -5.0
+offset_right = 1152.0
+offset_bottom = 643.0
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=2013507811]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.54509807, 0, 0.105882354, 1)
+theme_override_font_sizes/font_size = 50
+text = "GAME OVER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="VBoxContainer" unique_id=2089211745]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7294118, 0, 0.11764706, 1)
+text = "You survived until: WAVE X"
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="VBoxContainer" unique_id=2040109215]
+layout_mode = 2
+text = "Play Again"

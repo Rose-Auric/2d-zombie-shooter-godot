@@ -1,0 +1,7 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+build_web/
+Build_Windows/
+*.exe
+*.pck

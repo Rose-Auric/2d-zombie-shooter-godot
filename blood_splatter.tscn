@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://b1gcqfo1ip7eg"]
+
+[ext_resource type="Texture2D" uid="uid://cyni1vt4xg1ut" path="res://blood_splatter.png" id="1_h8hj0"]
+[ext_resource type="Script" uid="uid://c85xc83nai07a" path="res://blood_splatter.gd" id="1_nd4dr"]
+[ext_resource type="AudioStream" uid="uid://bfbxlw8hwjyh7" path="res://hit.wav" id="3_41rqh"]
+
+[node name="BloodSplatter" type="CPUParticles2D" unique_id=717070395]
+emitting = false
+amount = 3
+texture = ExtResource("1_h8hj0")
+lifetime = 0.4
+one_shot = true
+explosiveness = 1.0
+spread = 180.0
+initial_velocity_min = 20.0
+initial_velocity_max = 20.0
+scale_amount_min = 0.4
+scale_amount_max = 0.4
+color = Color(1, 0.09411765, 0, 1)
+script = ExtResource("1_nd4dr")
+
+[node name="HitSound" type="AudioStreamPlayer2D" parent="." unique_id=1049621354]
+stream = ExtResource("3_41rqh")
+autoplay = true

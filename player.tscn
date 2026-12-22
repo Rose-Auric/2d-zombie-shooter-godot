@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://lpxlki3qt27c"]
+
+[ext_resource type="Script" uid="uid://uppvx13cuk1u" path="res://player.gd" id="1_4flbx"]
+[ext_resource type="Texture2D" uid="uid://ddvp8y1xgf1r6" path="res://player (2).png" id="2_i3pqv"]
+[ext_resource type="AudioStream" uid="uid://duedskfhcxijm" path="res://gunshot.wav" id="3_i3pqv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_85gj7"]
+size = Vector2(84, 52)
+
+[node name="Player" type="CharacterBody2D" unique_id=2143145892 groups=["player"]]
+script = ExtResource("1_4flbx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=161683808]
+position = Vector2(-20, -16)
+shape = SubResource("RectangleShape2D_85gj7")
+
+[node name="Muzzle" type="Marker2D" parent="." unique_id=123212112]
+position = Vector2(23, -6)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=710919865]
+position = Vector2(-16, -16)
+rotation = 4.717625
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_i3pqv")
+
+[node name="ShootSound" type="AudioStreamPlayer2D" parent="." unique_id=1872591780]
+stream = ExtResource("3_i3pqv")
+volume_db = -3.0

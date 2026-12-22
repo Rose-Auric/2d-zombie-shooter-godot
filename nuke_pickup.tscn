@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://4t0qf7uhjfei"]
+
+[ext_resource type="Script" uid="uid://bwrcwuij02ycr" path="res://nuke_pickup.gd" id="1_5babg"]
+[ext_resource type="Texture2D" uid="uid://c8rjtf4au50qk" path="res://grenade.png" id="2_6a00i"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_85gj7"]
+size = Vector2(45.5, 55)
+
+[node name="NukePickup" type="Area2D" unique_id=1681824729]
+script = ExtResource("1_5babg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2003147024]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_6a00i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1514876263]
+position = Vector2(2.75, 0.5)
+shape = SubResource("RectangleShape2D_85gj7")
